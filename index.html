@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【美容師求人】美容師の"当たり前"を変える。｜長く働ける環境とキャリアを</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* * DESIGN CONCEPT: "SUSTAINABLE & ETHICAL SALON"
+         * Keywords: Trust, Clean, Future, Gender-Neutral
+         * Color: Slate Green, Earth Beige, White
+         */
+        
+        :root {
+            --primary: #2F4F4F; /* Dark Slate Gray (知性・安定) */
+            --primary-light: #e6ebeb;
+            --accent: #C0A080; /* Muted Gold (品質) */
+            --text-main: #333333;
+            --text-light: #666666;
+            --bg-body: #fdfdfd;
+            --bg-section: #f4f4f4;
+            --success: #2e8b57;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-body);
+            line-height: 1.8;
+            letter-spacing: 0.04em;
+            padding-bottom: 90px; /* Sticky CTA Space */
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .eng-font {
+            font-family: 'Montserrat', 'Noto Sans JP', sans-serif;
+            font-weight: 700;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        /* --- UI COMPONENTS --- */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 4px; /* Slightly rounded for professional look */
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(47, 79, 79, 0.3);
+            width: 100%;
+            max-width: 320px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.1);
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-primary:hover::after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(47, 79, 79, 0.4);
+        }
+
+        .btn-outline {
+            background: white;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background: var(--bg-section);
+        }
+
+        .section-padding {
+            padding: 90px 0;
+        }
+
+        /* --- 1. SENSORY: HERO SECTION --- */
+        .hero {
+            height: 90vh;
+            min-height: 650px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--primary);
+            color: white;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* 働くスタッフの自然な笑顔やチームワークを感じる写真 */
+            background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2084&q=80') no-repeat center center/cover;
+            opacity: 0.25;
+            transform: scale(1.05);
+            animation: breathe 15s infinite alternate;
+        }
+
+        @keyframes breathe {
+            0% { transform: scale(1.05); }
+            100% { transform: scale(1.15); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 800px;
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 6px 16px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            letter-spacing: 0.1em;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            line-height: 1.4;
+            margin-bottom: 25px;
+            font-feature-settings: "palt";
+        }
+
+        .hero h1 span {
+            display: block;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            font-weight: 500;
+            opacity: 0.9;
+        }
+
+        .hero-conditions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 40px;
+        }
+
+        .condition-badge {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            backdrop-filter: blur(4px);
+        }
+
+        /* --- 2. NERVE: WHY (Social Issues) --- */
+        .mission {
+            background: white;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--accent);
+            margin: 15px auto 0;
+        }
+
+        .mission-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            margin-top: 40px;
+        }
+
+        .mission-text {
+            text-align: left;
+        }
+
+        .mission-text p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .highlight {
+            background: linear-gradient(transparent 70%, #d4e0e0 70%);
+            font-weight: bold;
+        }
+
+        .mission-image {
+            position: relative;
+        }
+        
+        .mission-image img {
+            box-shadow: 20px 20px 0 var(--primary-light);
+        }
+
+        /* --- 3. NERVE: EVIDENCE (Numbers & Stats) --- */
+        .stats {
+            background: var(--primary);
+            color: white;
+            padding: 60px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 1rem;
+            opacity: 0.8;
+            margin-bottom: 10px;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .stat-unit {
+            font-size: 1.2rem;
+            color: white;
+        }
+
+        /* --- 4. NERVE: SAFETY (System & Environment) --- */
+        .system {
+            background: var(--bg-section);
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .system-card {
+            background: white;
+            padding: 35px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+            transition: transform 0.3s;
+            border-top: 4px solid var(--primary);
+        }
+
+        .system-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .system-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--text-main);
+        }
+
+        /* --- 5. NERVE: DETAILS (Recruit Info) --- */
+        .details {
+            background: white;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        .info-table th {
+            background: var(--primary);
+            color: white;
+            padding: 20px;
+            width: 30%;
+            text-align: left;
+            font-weight: 500;
+        }
+
+        .info-table td {
+            background: white;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .info-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* --- 6. NERVE: TRUST (Video) --- */
+        .trust {
+            background: linear-gradient(135deg, #2F4F4F 0%, #1a2e2e 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            border-radius: 8px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* --- 7. MUSCLE: STICKY CTA --- */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            padding: 15px 20px;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            z-index: 1000;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+        }
+
+        .sticky-cta.visible {
+            transform: translateY(0);
+        }
+
+        .cta-btn-wrapper {
+            flex: 1;
+            max-width: 400px;
+        }
+
+        .btn-sticky-main {
+            background: var(--primary);
+            color: white;
+            display: block;
+            text-align: center;
+            padding: 12px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .btn-sticky-sub {
+            background: #fff;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            display: block;
+            text-align: center;
+            padding: 12px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        /* Anchor Section */
+        .anchor-cta {
+            background: var(--bg-section);
+            text-align: center;
+        }
+
+        .cta-card {
+            background: white;
+            padding: 60px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero-content { padding: 0 10px; }
+            .hero-conditions { flex-direction: column; align-items: center; gap: 8px; }
+            .condition-badge { width: 100%; max-width: 280px; justify-content: center; }
+            .mission-grid { grid-template-columns: 1fr; }
+            .mission-image { order: -1; margin-bottom: 20px; }
+            .mission-image img { box-shadow: 10px 10px 0 var(--primary-light); }
+            .info-table th, .info-table td { display: block; width: 100%; }
+            .info-table th { padding-bottom: 5px; background: #fff; color: var(--primary); padding-left: 20px; border-bottom: none; }
+            .info-table td { padding-top: 5px; padding-left: 20px; border-bottom: 2px solid #f4f4f4; }
+            .sticky-cta { flex-direction: column; padding: 15px; }
+            .cta-btn-wrapper { width: 100%; max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <span class="hero-label">スタイリスト / アシスタント募集</span>
+            <h1>
+                <span>美容師の"当たり前"を変える。</span>
+                その仕事は、<br>誰かの未来をつくる。<br>
+                嘘のない評価と環境を。
+            </h1>
+            
+            <div class="hero-conditions">
+                <span class="condition-badge"><i class="fas fa-check"></i> 社会保険完備</span>
+                <span class="condition-badge"><i class="fas fa-check"></i> 年間休日120日</span>
+                <span class="condition-badge"><i class="fas fa-check"></i> 残業代全額支給</span>
+                <span class="condition-badge"><i class="fas fa-check"></i> 公平な評価制度</span>
+            </div>
+
+            <a href="#cta" class="btn-primary" style="background: white; color: var(--primary);">
+                募集要項を見る <i class="fas fa-arrow-down" style="margin-left:8px;"></i>
+            </a>
+        </div>
+    </header>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="0">
+                    <h3>年間休日</h3>
+                    <div><span class="stat-number count-up" data-target="120">0</span> <span class="stat-unit">日</span></div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3>有給消化率</h3>
+                    <div><span class="stat-number count-up" data-target="100">0</span> <span class="stat-unit">%</span></div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <h3>離職率(直近3年)</h3>
+                    <div><span class="stat-number count-up" data-target="3">0</span> <span class="stat-unit">%以下</span></div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <h3>平均月給</h3>
+                    <div><span class="stat-number count-up" data-target="32">0</span> <span class="stat-unit">万円</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding mission">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">なぜ、私たちが存在するのか？</h2>
+            
+            <div class="mission-grid">
+                <div class="mission-text" data-aos="fade-right">
+                    <p>
+                        今、美容業界は大きな岐路に立っています。<br>
+                        人手不足による長時間労働、不透明な給与体系、そして心身の疲弊。
+                    </p>
+                    <p>
+                        私たちは考えました。<br>
+                        <strong class="highlight">「働く美容師が幸せでなければ、お客様を幸せにすることなどできない」</strong>と。
+                    </p>
+                    <p>
+                        だから私たちは、業界の"悪しき慣習"を断ち切ります。<br>
+                        持続可能な働き方と、プロとしての社会貢献。<br>
+                        この2つを高いレベルで両立させることこそが、私たちのミッションです。
+                    </p>
+                </div>
+                <div class="mission-image" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80" alt="ミーティング風景">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding system">
+        <div class="container">
+            <h2 class="section-title" style="display:block; text-align:center;" data-aos="fade-up">「迷いなく働ける」3つの仕組み</h2>
+            <p style="text-align:center; margin-bottom:50px; color:var(--text-light);" data-aos="fade-up">精神論ではなく、組織のシステムとして働きやすさを保証します。</p>
+            
+            <div class="cards-grid">
+                <div class="system-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon"><i class="fas fa-tasks"></i></div>
+                    <h3>役割分担の明確化</h3>
+                    <p>「誰がやるかわからない仕事」を排除。レセプション、アシスタント、スタイリストの役割（JD）を明確にし、技術に集中できる環境をつくっています。</p>
+                </div>
+                <div class="system-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon"><i class="fas fa-balance-scale"></i></div>
+                    <h3>評価と報酬の連動</h3>
+                    <p>売上だけでなく、後輩育成やチームへの貢献も評価。「正しい行動」が給与に直結する透明な評価テーブルを公開しています。</p>
+                </div>
+                <div class="system-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon"><i class="fas fa-heart-pulse"></i></div>
+                    <h3>健康と生活の保障</h3>
+                    <p>社会保険完備はもちろん、健康診断、産休育休制度の実践、独自の退職金積立制度など、将来の不安を解消する制度を整えています。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding details">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">募集要項・詳細</h2>
+            <p style="margin-bottom:30px;" data-aos="fade-up">ごまかしのない、リアルな情報を公開します。</p>
+
+            <table class="info-table" data-aos="zoom-in">
+                <tr>
+                    <th>仕事内容</th>
+                    <td>
+                        <strong>美容師スタイリスト / アシスタント</strong><br>
+                        ・カウンセリングから仕上げまでの施術業務<br>
+                        ・後輩育成（スタイリストの場合）<br>
+                        ※ビラ配りやタオル洗濯等の業務委託（外部委託）を進めており、サロンワークに集中できます。
+                    </td>
+                </tr>
+                <tr>
+                    <th>給与</th>
+                    <td>
+                        <strong>月給 25万円 ～ 50万円</strong><br>
+                        ※経験・能力を考慮の上、当社規定により決定。<br>
+                        ※賞与年2回（業績連動）、昇給年1回<br>
+                        ※残業代は1分単位で全額支給します。
+                    </td>
+                </tr>
+                <tr>
+                    <th>勤務時間</th>
+                    <td>
+                        9:00 ～ 18:00 / 10:00 ～ 19:00（シフト制・実働8時間）<br>
+                        ※練習は全て営業時間内に行います。<br>
+                        ※平均残業時間：月10時間以内
+                    </td>
+                </tr>
+                <tr>
+                    <th>休日・休暇</th>
+                    <td>
+                        <strong>完全週休2日制（年間休日120日）</strong><br>
+                        土日休み相談可、年末年始、夏季休暇、有給休暇、慶弔休暇、産前産後・育児休暇（男女ともに取得実績100%）
+                    </td>
+                </tr>
+                <tr>
+                    <th>福利厚生</th>
+                    <td>
+                        社会保険完備、交通費全額支給、ウィッグ代補助、外部講習費負担、健康診断、インフルエンザ予防接種
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section class="section-padding trust">
+        <div class="container">
+            <h2 data-aos="fade-up">入社後の「リアル」を、正直に話します。</h2>
+            <p style="margin-bottom:40px; opacity:0.9;" data-aos="fade-up">良いことばかりではありません。現場の課題も含めて知ってください。</p>
+            
+            <div class="video-wrapper" data-aos="zoom-in">
+                <iframe src="https://www.youtube.com/embed/placeholder?controls=0" title="Interview Movie" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            
+            <p data-aos="fade-up">
+                <strong>特別対談：新卒入社3年目 × 中途入社店長</strong><br>
+                「入社前のイメージと違ったことは？」「ぶっちゃけ大変なことは？」
+            </p>
+        </div>
+    </section>
+
+    <section id="cta" class="section-padding anchor-cta">
+        <div class="container">
+            <div class="cta-card">
+                <h2 style="margin-bottom:20px; font-size:1.8rem;">あなたに合った方法で、<br>コンタクトしてください。</h2>
+                <p style="color:var(--text-light); margin-bottom:40px;">まずは話を聞いてみたい方も、すぐに応募したい方も歓迎します。</p>
+                
+                <div style="display:grid; gap:20px; max-width:500px; margin:0 auto;">
+                    <a href="#" class="btn-outline" style="display:block; padding:18px; border-radius:4px; text-decoration:none; font-weight:bold;">
+                        まずは話を聞いてみる（Web面談）
+                    </a>
+                    <a href="#" class="btn-primary" style="max-width:100%;">
+                        すぐに応募する（書類選考）
+                    </a>
+                </div>
+                
+                <p style="margin-top:30px; font-size:0.85rem; color:var(--text-light);">
+                    ※入社日はご相談に応じます。在職中の方もお気軽にご連絡ください。<br>
+                    ※秘密厳守いたします。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div id="sticky-cta" class="sticky-cta">
+        <div class="cta-btn-wrapper">
+            <a href="#" class="btn-sticky-sub">Web面談</a>
+        </div>
+        <div class="cta-btn-wrapper" style="flex:2;">
+            <a href="#cta" class="btn-sticky-main">応募・問い合わせ</a>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // AOS Init
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+
+        // Sticky CTA Toggle
+        const stickyCta = document.getElementById('sticky-cta');
+        const heroSection = document.querySelector('.hero');
+        
+        window.addEventListener('scroll', () => {
+            const heroBottom = heroSection.offsetHeight;
+            const scrollPos = window.scrollY;
+
+            if (scrollPos > heroBottom / 2) {
+                stickyCta.classList.add('visible');
+            } else {
+                stickyCta.classList.remove('visible');
+            }
+        });
+
+        // Number Counter Animation
+        const counters = document.querySelectorAll('.count-up');
+        const speed = 200; // The lower the slower
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 20);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        // Trigger counter when Stats section is in view
+        let counted = false;
+        const statsSection = document.querySelector('.stats');
+        
+        window.addEventListener('scroll', () => {
+            if(!counted && window.scrollY + window.innerHeight > statsSection.offsetTop + 100) {
+                animateCounters();
+                counted = true;
+            }
+        });
+    </script>
+</body>
+</html>
